@@ -26,7 +26,7 @@
       </nav>
 
       <h1>Політика конфіденційності</h1>
-      <p class="updated">Набуває чинності: 8 жовтня 2026 року</p>
+      <p class="updated">Набуває чинності: 4 грудня 2026 року</p>
 
       <div class="panel short" id="summary">
         <h2>Коротко</h2>
@@ -46,6 +46,7 @@
           <li><a href="#game-data">Ігрові дані та рейтинги</a></li>
           <li><a href="#ads">Реклама</a></li>
           <li><a href="#analytics">Аналітика та звіти про збої</a></li>
+          <li><a href="#integrity">Перевірка справжності застосунку</a></li>
           <li><a href="#notifications">Сповіщення</a></li>
           <li><a href="#device">Дані на пристрої</a></li>
           <li><a href="#not-collected">Чого ми не збираємо</a></li>
@@ -139,11 +140,31 @@
           </li>
           <li>
             <strong>Firebase Crashlytics</strong> надсилає звіт, коли застосунок
-            аварійно завершується: стек викликів, модель пристрою, версію ОС та
-            ідентифікатор встановлення.
+            аварійно завершується, і звіт про помилку, коли щось не вдається у
+            фоні (наприклад, код помилки входу): стек викликів або код помилки,
+            модель пристрою, версію ОС та ідентифікатор встановлення.
           </li>
         </ul>
         <p>Ми використовуємо ці дані лише для того, щоб розуміти, як грають, і виправляти помилки.</p>
+      </div>
+
+      <div class="panel" id="integrity">
+        <h2>Перевірка справжності застосунку</h2>
+        <p>
+          <strong>Firebase App Check</strong> допомагає переконатися, що запити
+          до наших серверів надходять від справжнього застосунку Shmat на
+          справжньому пристрої. Це захищає рейтинги від шахрайства та
+          зловживань. Для цього застосунок отримує короткочасний токен від
+          <strong>Apple App Attest / DeviceCheck</strong> (на iPhone та iPad) або
+          <strong>Google Play Integrity</strong> (на Android) і надсилає його
+          разом із запитом.
+        </p>
+        <p>
+          Токен повідомляє лише, чи виглядають застосунок і пристрій
+          справжніми. Він не містить вашого імені, email, контактів чи
+          місцезнаходження, і ми не використовуємо його, щоб ідентифікувати
+          вас або стежити за вами.
+        </p>
       </div>
 
       <div class="panel" id="notifications">
@@ -194,6 +215,11 @@
               <tr>
                 <td>Firebase Crashlytics</td>
                 <td>звіти про збої</td>
+                <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
+              </tr>
+              <tr>
+                <td>Firebase App Check, Apple App Attest / DeviceCheck, Google Play Integrity</td>
+                <td>перевірка справжності застосунку</td>
                 <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
               </tr>
               <tr>

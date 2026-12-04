@@ -26,7 +26,7 @@
       </nav>
 
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: 8 October 2026</p>
+      <p class="updated">Effective date: 4 December 2026</p>
 
       <div class="panel short" id="summary">
         <h2>The short version</h2>
@@ -46,6 +46,7 @@
           <li><a href="#game-data">Game data and leaderboards</a></li>
           <li><a href="#ads">Advertising</a></li>
           <li><a href="#analytics">Analytics and crash reports</a></li>
+          <li><a href="#integrity">App integrity checks</a></li>
           <li><a href="#notifications">Notifications</a></li>
           <li><a href="#device">Data on your device</a></li>
           <li><a href="#not-collected">What we do not collect</a></li>
@@ -139,11 +140,29 @@
           </li>
           <li>
             <strong>Firebase Crashlytics</strong> sends a crash report when the
-            app crashes: the stack trace, device model, OS version and an
-            installation identifier.
+            app crashes, and an error report when something fails in the
+            background (for example, a sign-in error code): the stack trace or
+            error code, device model, OS version and an installation identifier.
           </li>
         </ul>
         <p>We use these only to understand how the game is played and to fix bugs.</p>
+      </div>
+
+      <div class="panel" id="integrity">
+        <h2>App integrity checks</h2>
+        <p>
+          <strong>Firebase App Check</strong> helps confirm that requests to our
+          servers come from the genuine Shmat app on a real device, which
+          protects the leaderboards from cheating and abuse. To do this, the app
+          asks <strong>Apple App Attest / DeviceCheck</strong> (on iPhone and
+          iPad) or <strong>Google Play Integrity</strong> (on Android) for a
+          short-lived token and sends it with each request.
+        </p>
+        <p>
+          The token says only whether the app and device look genuine. It does
+          not contain your name, email, contacts or location, and we do not use
+          it to identify or track you.
+        </p>
       </div>
 
       <div class="panel" id="notifications">
@@ -194,6 +213,11 @@
               <tr>
                 <td>Firebase Crashlytics</td>
                 <td>crash reports</td>
+                <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
+              </tr>
+              <tr>
+                <td>Firebase App Check, Apple App Attest / DeviceCheck, Google Play Integrity</td>
+                <td>app integrity checks</td>
                 <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
               </tr>
               <tr>
