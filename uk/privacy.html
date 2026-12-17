@@ -26,14 +26,14 @@
       </nav>
 
       <h1>Політика конфіденційності</h1>
-      <p class="updated">Набуває чинності: 11 грудня 2026 року</p>
+      <p class="updated">Набуває чинності: 17 грудня 2026 року</p>
 
       <div class="panel short" id="summary">
         <h2>Коротко</h2>
         <ul>
           <li>Грати можна, не повідомляючи нам ні імені, ні email. Під час першого запуску застосунок створює <strong>анонімний акаунт</strong>.</li>
           <li>Твій <strong>нікнейм і результати публічні</strong> в рейтингах. Нікнейм генерується автоматично, його можна змінити.</li>
-          <li>Реклама <strong>неперсоналізована</strong>. Firebase Analytics і Crashlytics допомагають нам зрозуміти, як грають, і виправляти збої.</li>
+          <li>Реклама <strong>неперсоналізована</strong>. Firebase Analytics і Sentry допомагають нам зрозуміти, як грають, і виправляти збої.</li>
           <li>Ми не продаємо дані. <strong>Налаштування → Видалити акаунт</strong> прибирає акаунт і твої дані з наших серверів.</li>
         </ul>
       </div>
@@ -145,7 +145,7 @@
             приблизна країна).
           </li>
           <li>
-            <strong>Firebase Crashlytics</strong> надсилає звіт, коли застосунок
+            <strong>Sentry</strong> надсилає звіт, коли застосунок
             аварійно завершується, і звіт про помилку, коли щось не вдається у
             фоні (наприклад, код помилки входу): стек викликів або код помилки,
             модель пристрою, версію ОС та ідентифікатор встановлення.
@@ -219,9 +219,9 @@
                 <td><a href="https://support.google.com/analytics/answer/6004245?hl=uk" rel="noopener">Дані Google Analytics</a></td>
               </tr>
               <tr>
-                <td>Firebase Crashlytics</td>
+                <td>Sentry (Functional Software, Inc.)</td>
                 <td>звіти про збої</td>
-                <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
+                <td><a href="https://sentry.io/privacy/" rel="noopener">Sentry privacy</a></td>
               </tr>
               <tr>
                 <td>Firebase App Check, Apple App Attest / DeviceCheck, Google Play Integrity</td>
@@ -252,8 +252,9 @@
         <h2>Де зберігаються дані</h2>
         <p>
           Ігрові дані в Cloud Firestore зберігаються в регіоні Google Cloud
-          <strong>europe-west1 (Бельгія)</strong>. Firebase Authentication,
-          Analytics, Crashlytics і AdMob — глобальні сервіси Google і можуть
+          <strong>europe-west1 (Бельгія)</strong>. Звіти про збої в Sentry
+          зберігаються в ЄС (Німеччина). Firebase Authentication, Analytics і
+          AdMob — глобальні сервіси Google і можуть
           обробляти дані у США та інших країнах. Для передавання даних за межі
           ЄЕЗ і Великої Британії Google застосовує гарантії, як-от EU–U.S. Data
           Privacy Framework і стандартні договірні положення. Дані шифруються

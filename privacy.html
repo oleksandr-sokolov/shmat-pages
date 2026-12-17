@@ -26,14 +26,14 @@
       </nav>
 
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: 11 December 2026</p>
+      <p class="updated">Effective date: 17 December 2026</p>
 
       <div class="panel short" id="summary">
         <h2>The short version</h2>
         <ul>
           <li>You can play without giving us your name or email. The app creates an <strong>anonymous account</strong> on first launch.</li>
           <li>Your <strong>nickname and scores are public</strong> on the leaderboards. The nickname is generated for you and you can change it.</li>
-          <li>Ads are <strong>non-personalized</strong>. We use Firebase Analytics and Crashlytics to understand usage and fix crashes.</li>
+          <li>Ads are <strong>non-personalized</strong>. We use Firebase Analytics and Sentry to understand usage and fix crashes.</li>
           <li>We do not sell your data. <strong>Settings → Delete account</strong> removes your account and your data from our servers.</li>
         </ul>
       </div>
@@ -146,7 +146,7 @@
             approximate country).
           </li>
           <li>
-            <strong>Firebase Crashlytics</strong> sends a crash report when the
+            <strong>Sentry</strong> sends a crash report when the
             app crashes, and an error report when something fails in the
             background (for example, a sign-in error code): the stack trace or
             error code, device model, OS version and an installation identifier.
@@ -218,9 +218,9 @@
                 <td><a href="https://support.google.com/analytics/answer/6004245" rel="noopener">Google Analytics data</a></td>
               </tr>
               <tr>
-                <td>Firebase Crashlytics</td>
+                <td>Sentry (Functional Software, Inc.)</td>
                 <td>crash reports</td>
-                <td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></td>
+                <td><a href="https://sentry.io/privacy/" rel="noopener">Sentry privacy</a></td>
               </tr>
               <tr>
                 <td>Firebase App Check, Apple App Attest / DeviceCheck, Google Play Integrity</td>
@@ -251,9 +251,10 @@
         <h2>Where data is stored</h2>
         <p>
           Game data in Cloud Firestore is stored in Google Cloud region
-          <strong>europe-west1 (Belgium)</strong>. Firebase Authentication,
-          Analytics, Crashlytics and AdMob are global Google services and may
-          process data in the United States and other countries. For transfers
+          <strong>europe-west1 (Belgium)</strong>. Crash reports in Sentry are
+          stored in the EU (Germany). Firebase Authentication, Analytics and
+          AdMob are global Google services and may process data in the United
+          States and other countries. For transfers
           outside the EEA and the UK, Google relies on safeguards such as the
           EU–U.S. Data Privacy Framework and Standard Contractual Clauses.
           Data is encrypted in transit. We do not sell your data and do not
